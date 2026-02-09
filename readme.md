@@ -1,15 +1,32 @@
-<<<<<<< HEAD
 # Full-Stack Todo Web Application
 
-This project implements a secure multi-user todo application with authentication, JWT-based API access, and persistent storage. Users can sign up, log in, manage tasks, and access protected resources.
+Phase II – Full-Stack Todo Web Application
+Project Overview
+Phase II: Todo Full-Stack Web Application implements a secure multi-user todo application with persistent storage, JWT-based authentication, and a responsive frontend. The project transforms a console-based todo app into a full web application using Spec-Kit Plus and Claude Code for spec-driven development.
+
+## Key Goals:
+
+Multi-user task management
+User authentication and authorization
+Persistent storage in Neon PostgreSQL
+RESTful APIs
+Responsive Next.js frontend
 
 ## Features
 
-- User registration and authentication with JWT
-- Secure task management (Create, Read, Update, Delete, Complete)
-- Multi-user data isolation
-- Persistent storage with PostgreSQL
-- Responsive web interface
+User Authentication: Registration, login, and logout with JWT tokens
+Task Management: Create, read, update, delete, and mark tasks complete
+User Isolation: Each user sees only their own tasks
+Persistent Storage: Tasks and users stored in Neon Serverless PostgreSQL
+Responsive UI: Works on desktop and mobile
+Spec-Driven Development: All features guided by Spec-Kit Plus specifications
+Security:
+
+JWT-based stateless authentication
+
+Environment-based secrets (BETTER_AUTH_SECRET, DATABASE_URL)
+
+Passwords hashed with bcrypt
 
 ## Tech Stack
 
@@ -54,6 +71,10 @@ This project implements a secure multi-user todo application with authentication
 - `PUT /api/tasks/{id}`
 - `DELETE /api/tasks/{id}`
 - `PATCH /api/tasks/{id}/complete`
-=======
-# phase-II-
->>>>>>> 7b77589eab766d255f13b0cfb92db943fe0021a2
+
+# Security Notes
+
+JWT tokens enforce stateless authentication
+User isolation: Users cannot access tasks of other users
+Password hashing: Uses bcrypt for storing passwords securely
+Environment secrets must not be committed to repo
